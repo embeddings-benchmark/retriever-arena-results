@@ -7,8 +7,8 @@
     "revision": "617612fa63afcb60e3b134bed8b7216a99707c37"
   },
   "mteb_version": "2.20.10",
-  "gym_version": "0.3.0",
-  "gym_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
+  "arena_version": "0.3.0",
+  "arena_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
   "evaluation_time": 9.34127426147461,
   "config": {
     "corpus_id": "mteb/HotpotQA_test_top_250_only_w_correct-v2@617612fa63afcb60e3b134bed8b7216a99707c37/default/test",

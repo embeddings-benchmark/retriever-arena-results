@@ -7,8 +7,8 @@
     "revision": "4106e6bcc72e0698d714ea8b101355e3e238431a"
   },
   "mteb_version": "2.20.10",
-  "gym_version": "0.3.0",
-  "gym_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
+  "arena_version": "0.3.0",
+  "arena_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
   "evaluation_time": 0.652327299118042,
   "config": {
     "corpus_id": "mteb/AILA_casedocs@4106e6bcc72e0698d714ea8b101355e3e238431a/default/test",

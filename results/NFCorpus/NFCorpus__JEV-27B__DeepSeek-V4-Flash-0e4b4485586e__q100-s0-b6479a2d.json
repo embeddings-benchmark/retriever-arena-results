@@ -7,8 +7,8 @@
     "revision": "ec0fa4fe99da2ff19ca1214b7966684033a58814"
   },
   "mteb_version": "2.20.10",
-  "gym_version": "0.3.0",
-  "gym_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
+  "arena_version": "0.3.0",
+  "arena_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
   "evaluation_time": 10.274576902389526,
   "config": {
     "corpus_id": "mteb/nfcorpus@ec0fa4fe99da2ff19ca1214b7966684033a58814/default/test",

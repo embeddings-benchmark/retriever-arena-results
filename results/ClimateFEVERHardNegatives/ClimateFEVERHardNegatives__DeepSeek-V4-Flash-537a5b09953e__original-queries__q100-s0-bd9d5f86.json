@@ -7,8 +7,8 @@
     "revision": "3a309e201f3c2c4b13bd4a367a8f37eee2ec1d21"
   },
   "mteb_version": "2.20.10",
-  "gym_version": "0.3.0",
-  "gym_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
+  "arena_version": "0.3.0",
+  "arena_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
   "evaluation_time": 6.4197773933410645,
   "config": {
     "corpus_id": "mteb/ClimateFEVER_test_top_250_only_w_correct-v2@3a309e201f3c2c4b13bd4a367a8f37eee2ec1d21/default/test",

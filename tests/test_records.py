@@ -1,10 +1,10 @@
 from pathlib import Path
 
-from mteb_gym import Result
+from retriever_arena import Result
 
 
-def test_records_load_with_the_gym():
-    """Every file loads as a gym record and sits in results/<its task>/."""
+def test_records_load_with_the_arena():
+    """Every file loads as an arena record and sits in results/<its task>/."""
     for path in Path("results").rglob("*.json"):
         result = Result.from_disk(path)
         task = result.record["task_name"]

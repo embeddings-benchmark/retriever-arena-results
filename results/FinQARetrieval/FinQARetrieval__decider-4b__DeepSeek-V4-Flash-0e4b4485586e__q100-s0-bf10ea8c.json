@@ -7,8 +7,8 @@
     "revision": "bdd1903ce03153129480bfc14b710e3d612c1efd"
   },
   "mteb_version": "2.20.10",
-  "gym_version": "0.3.0",
-  "gym_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
+  "arena_version": "0.3.0",
+  "arena_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
   "evaluation_time": 1.8148701190948486,
   "config": {
     "corpus_id": "embedding-benchmark/FinQA@bdd1903ce03153129480bfc14b710e3d612c1efd/default/test",

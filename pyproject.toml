@@ -1,13 +1,13 @@
 [project]
-name = "gym-results"
+name = "retriever-arena-results"
 version = "0.1.0"
-description = "The results repository for MTEB Gym"
+description = "The results repository for Retriever Arena"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = ["mteb-gym"]
+dependencies = ["retriever-arena"]
 
 [dependency-groups]
 dev = ["pytest>=8.3.4"]
 
 [tool.uv.sources]
-mteb-gym = { git = "https://github.com/embeddings-benchmark/MTEB-gym" }
+retriever-arena = { git = "https://github.com/embeddings-benchmark/retriever-arena" }

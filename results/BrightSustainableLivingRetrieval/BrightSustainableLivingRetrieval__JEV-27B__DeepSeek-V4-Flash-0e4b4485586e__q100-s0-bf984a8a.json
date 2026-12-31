@@ -7,8 +7,8 @@
     "revision": "c26703e6600d97c579ee2985f16cf307db13ed85"
   },
   "mteb_version": "2.20.10",
-  "gym_version": "0.3.0",
-  "gym_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
+  "arena_version": "0.3.0",
+  "arena_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
   "evaluation_time": 13.970947265625,
   "config": {
     "corpus_id": "mteb/BRIGHT@c26703e6600d97c579ee2985f16cf307db13ed85/default/standard",
