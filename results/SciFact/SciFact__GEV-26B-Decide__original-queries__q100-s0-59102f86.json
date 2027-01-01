@@ -7,8 +7,8 @@
     "revision": "d56462d0e63a25450459c4f213e49ffdb866f7f9"
   },
   "mteb_version": "2.20.10",
-  "gym_version": "0.3.0",
-  "gym_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
+  "arena_version": "0.3.0",
+  "arena_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
   "evaluation_time": 4.562303304672241,
   "config": {
     "corpus_id": "mteb/scifact@d56462d0e63a25450459c4f213e49ffdb866f7f9/default/test",

@@ -7,8 +7,8 @@
     "revision": "080c9ed6267b65029207906e815d44a9240bafca"
   },
   "mteb_version": "2.20.10",
-  "gym_version": "0.3.0",
-  "gym_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
+  "arena_version": "0.3.0",
+  "arena_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
   "evaluation_time": 10.318238258361816,
   "config": {
     "corpus_id": "mteb/FEVER_test_top_250_only_w_correct-v2@080c9ed6267b65029207906e815d44a9240bafca/default/test",

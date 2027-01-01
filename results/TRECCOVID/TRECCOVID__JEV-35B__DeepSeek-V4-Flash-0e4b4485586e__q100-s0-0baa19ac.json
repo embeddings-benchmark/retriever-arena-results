@@ -7,8 +7,8 @@
     "revision": "bb9466bac8153a0349341eb1b22e06409e78ef4e"
   },
   "mteb_version": "2.20.10",
-  "gym_version": "0.3.0",
-  "gym_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
+  "arena_version": "0.3.0",
+  "arena_revision": "e04e22f3aad2aa37a7be3b39e14a73326237ec00",
   "evaluation_time": 9.530181169509888,
   "config": {
     "corpus_id": "mteb/trec-covid@bb9466bac8153a0349341eb1b22e06409e78ef4e/default/test",
